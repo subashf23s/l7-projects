@@ -4,7 +4,6 @@ export interface Collection {
   handle: string;
   id?: string;
   image?: Image | null;
-  path: string;
   seo: SEO;
   title: string;
   updatedAt?: string;

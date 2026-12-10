@@ -7,7 +7,6 @@ import { getAllCollections } from '@/lib/collections';
 export default async function CollectionsPage() {
   const collections = await getAllCollections();
   const viewCollectionLabel = 'View this collection';
-  console.log('ALL COLLECTIONS', collections);
   return (
     <Page className='md:pt-20'>
       <Container>

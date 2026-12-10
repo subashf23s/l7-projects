@@ -8,7 +8,7 @@ export const COLLECTION_FIELDS_FRAGMENT = gql(
     title
     description
     image {
-      url
+        url
         altText
         width
         height
@@ -26,11 +26,10 @@ export const COLLECTIONS_QUERY = gql(
   `
     query Collections(
     $first: Int!
-    $after: String
     $country: CountryCode
     $language: LanguageCode
     ) @inContext(country: $country, language: $language){
-    collections(first: $first, after: $after, sortKey: TITLE){
+    collections(first: $first, sortKey: TITLE){
         edges {
         node {
           ...CollectionFields
